@@ -1,0 +1,204 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+}
+
+body{
+  background-color: ghostwhite;
+  font-family: tahoma;
+  
+}
+
+
+
+
+.my-logo img{
+  width: 160px;
+  margin-top: 0px;
+}
+
+.my-logo{
+  margin: auto;
+  width: 160px;
+}
+
+.about{
+  text-align: center;
+  color: rgb(0, 42, 109);
+  font-family: tahoma;
+  margin-top: 10px;
+  margin-bottom: 0px;
+ 
+}
+
+.Quetions-1{
+  width: 80vw;
+  margin: auto;
+}
+
+
+.tilte-2{
+  text-align: center;
+  font-size: 22px;
+ line-height: 23px;
+  margin-top: 0px;
+  margin-bottom: 30px;
+  font-family: tahoma;
+  color: rgb(0, 42, 109);
+}
+
+
+
+
+.Quetions{
+  width: 65vw;
+  height: 730px;
+  margin: auto;
+  background-color: lightgray;
+  padding: 18px;
+  margin-bottom: 24px;
+}
+
+.Quetions p{
+  margin-top: 0px;
+  margin-bottom: 35px;
+  font-family: tahoma;
+  font-weight: 300;
+  color: rgb(0, 42, 109);
+}
+
+
+.Quetions-muhimmancin{
+  width: 65vw;
+  height: 130px;
+  margin: auto;
+  background-color: lightgray;
+  padding: 18px;
+  margin-bottom: 35px;
+}
+
+.WEB-DEVELOPER{
+  width: 80vw;
+  
+  margin: auto;
+  background-color: lightgray;
+
+  margin-bottom: 100px;
+}
+
+
+
+
+
+.Quetions-muhimmancin p{
+  margin-top: 0px;
+  margin-bottom: 35px;
+  font-family: tahoma;
+  font-weight: 300;
+  color: rgb(0, 42, 109);
+}
+
+
+.one-Quetions-muhimmanci{
+  
+  font-family: tahoma;
+  font-weight: bold;
+  color: rgb(255, 0, 0);
+  font-size: 20px;
+}
+
+
+
+.Quetions b{
+  margin-top: 44px;
+  margin-bottom: 40x;
+  font-family: tahoma;
+  font-weight: bold;
+  color: rgb(0, 42, 109);
+  font-size: 20px;
+}
+
+
+.one-Quetions{
+  
+  font-family: tahoma;
+  font-weight: bold;
+  color: rgb(0, 42, 109);
+  font-size: 20px;
+}
+
+.header-Quetions{
+  text-align: center;
+  color: rgb(0, 42, 109);;
+  font-family: tahoma;
+  margin-top: 17px;
+  margin-bottom:  5px;
+}
+
+
+
+
+@media(max-width: 700px){
+  
+
+  .Quetions-muhimmancin{
+    width: 80vw;
+    height: 200px;
+    margin-top: 20px;
+  }
+  .Quetions{
+    width: 80vw;
+    height: 1050px;
+    margin: auto;
+    background-color: lightgray;
+    padding: 18px;
+    
+  }
+
+  .Quetions-1{
+    width: 80vw;
+    margin: auto;
+  }
+
+  .Quetions p{
+    margin-top: 0px;
+    margin-bottom: 35px;
+    font-family: tahoma;
+    font-weight: 300;
+    color: rgb(0, 42, 109);
+  }
+
+  .Quetions b{
+    margin-top: 44px;
+    margin-bottom: 40x;
+    font-family: tahoma;
+    font-weight: bold;
+    color: rgb(0, 42, 109);
+    font-size: 18px;
+  }
+  
+  
+  .one-Quetions{
+    
+    font-family: tahoma;
+    font-weight: bold;
+    color: rgb(0, 42, 109);
+    font-size: 18px;
+  }
+  
+  .tilte-2{
+    text-align: center;
+    font-size: 19px;
+   line-height: 23px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-family: tahoma;
+    color: rgb(0, 42, 109);
+  }
+  
+  
+  
+  
+  
+}
